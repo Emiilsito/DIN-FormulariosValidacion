@@ -66,43 +66,7 @@ function Nav() {
         aria-label="Navegación principal"
       >
         <NavLink
-          to="/"
-          onClick={closeMenu}
-          className={({ isActive }) =>
-            isActive
-              ? "font-bold underline block mb-4 md:mb-0"
-              : "hover:underline block mb-4 md:mb-0"
-          }
-        >
-          Inicio
-        </NavLink>
-
-        <NavLink
-          to="/peliculas"
-          onClick={closeMenu}
-          className={({ isActive }) =>
-            isActive
-              ? "font-bold underline block mb-4 md:mb-0"
-              : "hover:underline block mb-4 md:mb-0"
-          }
-        >
-          Películas
-        </NavLink>
-
-        <NavLink
-          to="/interpretes"
-          onClick={closeMenu}
-          className={({ isActive }) =>
-            isActive
-              ? "font-bold underline block mb-4 md:mb-0"
-              : "hover:underline block mb-4 md:mb-0"
-          }
-        >
-          Intérpretes
-        </NavLink>
-
-        <NavLink
-          to="/admin"
+          to="/formulario-disco"
           onClick={closeMenu}
           className={({ isActive }) =>
             isActive
@@ -110,7 +74,7 @@ function Nav() {
               : "hover:underline block"
           }
         >
-          Admin
+          Formulario Disco
         </NavLink>
       </nav>
     </>
